@@ -1,0 +1,7 @@
+<template>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <!-- Content goes here -->
+  </div>
+</template>
+
+<!-- 交流QQ群:75四5七三7七8 -->
